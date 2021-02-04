@@ -20,6 +20,6 @@
 
 ## Ammo module
 ![Ammo module](https://i.gyazo.com/1081a35e409f68418275c5c5378f65ee.png)
-Ammo: Put ammo magazine classname. ie.`8Rnd_82mm_Mo_shells`
-Count: Ammo count.
+* Ammo: Put ammo magazine classname. ie.`8Rnd_82mm_Mo_shells`
+* Count: Ammo count.
 
