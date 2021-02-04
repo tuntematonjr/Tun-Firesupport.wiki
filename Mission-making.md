@@ -1,10 +1,11 @@
+# Editor
 ![editor](https://i.gyazo.com/377143f8eb3e079ed23e1b26e138c29a.jpg)
 1. There are 2 modules. Gun and Ammo.
 2. Gun module. Each gun module represents one "battery".
 3. Ammo module. You can have multiple ammo modules for one gun module.
 
 
-
+## Gun Module
 ![Gun Module](https://i.gyazo.com/b24034ecb91c1b645d8f3b5bc726d4da.png)
 * Gun classname: give vehicle classname in non string format. ie.`B_Mortar_01_F`
 * Displayname: Unique name wich is shown in arty list
@@ -17,7 +18,7 @@
 * Create marker: Create marker to map, where this "unit" is located.
 
 
-
+## Ammo module
 ![Ammo module](https://i.gyazo.com/1081a35e409f68418275c5c5378f65ee.png)
 Ammo: Put ammo magazine classname. ie.`8Rnd_82mm_Mo_shells`
 Count: Ammo count.
