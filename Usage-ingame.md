@@ -21,8 +21,8 @@ At third drop down menu, you chose firemode
 1. Chose gun.
 2. Chose ammo type.
 3. Chose firemode.
-4. Only numbers. Easting is x (horizontal) axis (read from top or bottom side of map).
-5. Only numbers. Northing is y (vertical) axis (read from left or right side of map).
+4. Only numbers. Easting is x (horizontal) axis (read from top or bottom side of map). Max 5 digit accuracy.
+5. Only numbers. Northing is y (vertical) axis (read from left or right side of map). Max 5 digit accuracy.
 6. Same as 4. but some firemissions need also end point.
 7. Same as 5. but some firemissions need also end point.
 8. Only Numbers. How many rounds will be shot.
@@ -41,6 +41,6 @@ At third drop down menu, you chose firemode
 4. Copy paste array of values to editbox at left and press this.
 5. After pressing this button. Copy paste array from editbox at left (6.) to somewhere else, like text file at your desktop and save it.
 6. To export, copy and save this array somwhere, like desktop text file.    To import bookmarks, copy your array of values here.
-* example array: [["Arty Creep [03511:05622]","03511","05622","041","053",2,"Arty",0,"155 mm HE Shells",1,"Creeping barrage","51","300","20"],["Smoke 1 [0941:061]","0941","061","041","053",0,"Mortart 1",1,"Smoke Shell (White)",0,"Standard","2","50","10"]]
+* example array: `[["Arty Creep [03511:05622]","03511","05622","041","053",2,"Arty",0,"155 mm HE Shells",1,"Creeping barrage","51","300","20"],["Smoke 1 [0941:061]","0941","061","041","053",0,"Mortart 1",1,"Smoke Shell (White)",0,"Standard","2","50","10"]]`
 7. Bookmark list.
 8. Back to minimap view.
