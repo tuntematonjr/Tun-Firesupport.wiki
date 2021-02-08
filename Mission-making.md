@@ -4,6 +4,7 @@
 2. Gun module. Each gun module represents one "battery".
 3. Ammo module. You can have multiple ammo modules for one gun module.
 
+You just need to sync ammo modules to gun module.
 
 ## Gun Module
 ![Gun Module](https://i.gyazo.com/b24034ecb91c1b645d8f3b5bc726d4da.png)
