@@ -1,5 +1,6 @@
 ![Main screen](https://i.gyazo.com/874d9ce746c07c7cdb3c408368ea49d7.jpg)
 This is the main screen when you first open it from ACE SelfInteraction.
+Every player who has "Military Tablet" classname:`tun_tablet` item, can call firesupport.
 
 
 ![Battery](https://i.gyazo.com/24c4f843988f93f631531f2fd40fccfd.jpg)
