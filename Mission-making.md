@@ -6,6 +6,8 @@
 
 You just need to sync ammo modules to gun module.
 
+Every player who has "Military Tablet" classname:`tun_tablet` item, can call firesupport.
+
 ## Gun Module
 ![Gun Module](https://i.gyazo.com/b24034ecb91c1b645d8f3b5bc726d4da.png)
 * Gun classname: give vehicle classname in non string format. ie.`B_Mortar_01_F`
