@@ -3,7 +3,7 @@ This is the main screen when you first open it from ACE SelfInteraction.
 
 Every player who has "Military Tablet" classname:`tun_tablet` item, can call firesupport.
 
-
+##  Main screen
 ![All the things](https://i.gyazo.com/720a822ca2d6275c23949759e28217d1.jpg)
 1. Choose gun and ammo type. Number inside () is gun count.
 2. Coordinates or TRP
@@ -30,7 +30,7 @@ Every player who has "Military Tablet" classname:`tun_tablet` item, can call fir
 14. Gun status. Avaible, firing etc.
 15. Fire or add queue.
 
-
+##  Bookmarks
 ![Bookmark](https://i.gyazo.com/cfffc3a5390e304d6cac4fd87975d341.jpg)
 1. To export, copy and save this array somewhere, like desktop text file.    To import bookmarks, copy your array of values here.
     > example array: `[[["Wall firemission 1 [TRP-Norht Factory [031:070]]","031","068","00000","00000",[0,0],"Mortart 1 (1)","HE Mortar Shells",2,"The Wall","50","50","2",true,true,false,"HH","MM","SS",true,0,1,"TRP-Norht Factory [031:070]","TRP-South houses [02900:06699]"]],[["TRP-Norht Factory [031:070]","031","070"],["TRP-South houses [02900:06699]","02900","06699"],["TRP-Church [031:068]","031","068"]]]`
